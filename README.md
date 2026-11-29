@@ -149,7 +149,7 @@ Sherrelle Tanner is a payroll and accounting professional with experience in mul
 
 **Creator:** Koluit
 
-Source: Kaggle — Original Dataset
+**Source:** Kaggle — [Original Dataset](https://www.kaggle.com/datasets/koluit/human-resource-data-set-the-company)
 
 Dataset Version Note: The source dataset receives automatic updates. The exact version used for final validation could not be independently confirmed. Future dataset versions may produce different results.
 **License:** [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/)
